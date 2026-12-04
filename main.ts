@@ -1,1 +1,2 @@
-console.log('My GPS rerouted me through a medieval jousting tournament and my horse refused to yield the right of way.');
+const line = 'My GPS rerouted me through a medieval jousting tournament and my horse refused to yield the right of way.';
+console.log(`${line}`);
